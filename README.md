@@ -1,5 +1,10 @@
 # Symos 0.3.0 tiny
 
+A tiny x86/64 bootable hobby kernel, custom low-memory, single-threaded, singleton for experimenting.  
+
+<img width="1286" height="863" alt="bootlog" src="https://github.com/user-attachments/assets/1c52ea23-4598-48d5-9487-8a61f509aeff" />  
+
+
 # File structure
 
 ```
