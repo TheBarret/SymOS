@@ -14,6 +14,7 @@ A tiny x86/64 bootable hobby kernel, custom low-memory, single-threaded, singlet
         \GNUmakefile
         \linkers-scripts\
         \kernel\GNUmakefile
+        \kernel\src\main.c
         \kernel\src\core
         \kernel\src\core\arch
         \kernel\src\core\dev
