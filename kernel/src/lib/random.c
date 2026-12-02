@@ -37,11 +37,9 @@ uint16_t rnd_next(void) {
     x ^= (uint16_t)(x >> 9);
     x ^= (uint16_t)(x << 8);
     g_state = x;
-
     g_ring[g_head] = (uint8_t)(x & 0xFFu);
     g_head = (g_head + 1u) % RND_RING_SIZE;
     g_count++;
-
     return x;
 }
 
